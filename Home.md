@@ -25,7 +25,7 @@ by [NutCracker](wiki/NutCracker), [Koronich](wiki/Koronich), [Sanator](wiki/Sana
 
 [Требования к системе](wiki/PepegaSRS)
 
-* [System Feature "Structure"](wiki/SRS/PepegaSRS/#Structure)
+* [System Feature "Structure"](wiki/SRS/PepegaSRS)
 
-* [System Feature "Interface"](wiki/SRS/PepegaSRS/#Interface)
+* [System Feature "Interface"](wiki/SRS/PepegaSRS)
 
