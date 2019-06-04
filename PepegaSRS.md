@@ -1,5 +1,5 @@
 # 3.	System Features (FR)
-[LOL](https://github.com/pi17v-groupdynamics/AAA-Pepega-Team-Repository/wiki/PepegaSRS)
+
 ## 3.1 System Feature «Structure»
 
 ### 3.1.1 Description and Priority
@@ -28,7 +28,7 @@
 Продукт должен иметь простой, понятный каждому интерфейс.
 
 - REQ-1: Интерфейс программы должен содержать лишь необходимые
-
+[Interface]
 ## 3.2 System Feature «Interface»
 # 3.2.1 Description and Priority
 - Продукт должен иметь простой, понятный каждому интерфейс.
